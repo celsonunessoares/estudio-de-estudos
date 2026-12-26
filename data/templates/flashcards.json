@@ -1,0 +1,11 @@
+{
+  "version": 1,
+  "flashcards": [
+    {
+      "id": "cartao-001",
+      "front": "[Pergunta]",
+      "back": "[Resposta]",
+      "subject": ""
+    }
+  ]
+}

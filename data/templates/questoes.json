@@ -1,0 +1,44 @@
+{
+  "version": 1,
+  "questions": [
+    {
+      "id": "questao-001",
+      "number": 1,
+      "prompt": "[Enunciado]",
+      "subject": "[Assunto]",
+      "subtopic": "[Subassunto]",
+      "difficulty": "Média",
+      "discipline": "",
+      "block": "",
+      "origin": "",
+      "reference": "[Referência]",
+      "basis": "[Fundamentação]",
+      "explanation": "[Resumo explicativo]",
+      "trap": "",
+      "bizu": "",
+      "correct": "alt-a",
+      "options": [
+        {
+          "id": "alt-a",
+          "text": "[Texto A]",
+          "comment": "[Comentário A]"
+        },
+        {
+          "id": "alt-b",
+          "text": "[Texto B]",
+          "comment": "[Comentário B]"
+        },
+        {
+          "id": "alt-c",
+          "text": "[Texto C]",
+          "comment": "[Comentário C]"
+        },
+        {
+          "id": "alt-d",
+          "text": "[Texto D]",
+          "comment": "[Comentário D]"
+        }
+      ]
+    }
+  ]
+}

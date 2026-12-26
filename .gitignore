@@ -1,0 +1,27 @@
+# Dependencies
+node_modules/
+
+# Test output
+work/
+.env
+.env.local
+test-results/
+playwright-report/
+
+# Environment
+.env
+.env.*
+!.env.example
+
+# Editor and OS files
+.vscode/
+.idea/
+*.log
+*.tmp
+Thumbs.db
+.DS_Store
+
+# Python
+__pycache__/
+*.py[cod]
+.vercel

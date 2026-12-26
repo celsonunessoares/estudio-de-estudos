@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "materials": [
+    {
+      "id": "material-001",
+      "title": "[Título]",
+      "type": "Material",
+      "subject": "",
+      "block": "",
+      "discipline": "",
+      "reference": "",
+      "content": "[Conteúdo]"
+    }
+  ]
+}
